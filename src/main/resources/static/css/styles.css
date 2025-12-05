@@ -1,0 +1,31 @@
+/* Estilos para el carrusel de trabajos */
+.carousel-item img {
+    height: 600px;
+    object-fit: contain; /* Cambiado a 'contain' para respetar la relación de aspecto */
+    width: 100%;
+    cursor: pointer; /* Cambia el cursor para indicar que la imagen es clickeable */
+    background-color: #f8f9fa; /* Añade un color de fondo sutil para las barras laterales */
+}
+
+/* Mejora el contraste de los controles del carrusel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+
+/* Ajustes para el cuerpo del modal para que no tenga padding */
+.modal-body {
+    padding: 0;
+}
+
+/* Estilos adicionales para el footer para que se mantenga abajo si el contenido es corto */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
